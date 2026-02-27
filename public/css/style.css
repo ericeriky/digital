@@ -1,24 +1,24 @@
 /* ==========================================
-   Ericky Digital World - Cyber Tech Theme
+   Ericky Digital World - Light Clean Theme
    ========================================== */
 
 :root {
-    --primary: #00f5ff;
-    --primary-dark: #00c4cc;
-    --secondary: #ff00ff;
-    --accent: #ffff00;
-    --dark-bg: #0a0a0f;
-    --dark-card: #12121a;
-    --dark-card-hover: #1a1a25;
-    --text-light: #ffffff;
-    --text-muted: #a0a0b0;
-    --gradient-1: linear-gradient(135deg, #00f5ff 0%, #ff00ff 100%);
-    --gradient-2: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 100%);
-    --glow-primary: 0 0 20px rgba(0, 245, 255, 0.5);
-    --glow-secondary: 0 0 20px rgba(255, 0, 255, 0.5);
-    --border-color: rgba(0, 245, 255, 0.2);
-    --font-display: 'Orbitron', sans-serif;
-    --font-body: 'Rajdhani', sans-serif;
+    --primary: #007aff;
+    --primary-dark: #0056cc;
+    --secondary: #34c759;
+    --accent: #ff9500;
+    --light-bg: #f5f5f7;
+    --light-card: #ffffff;
+    --light-card-hover: #f0f0f2;
+    --text-dark: #1a1a1a;
+    --text-muted: #6e6e73;
+    --gradient-1: linear-gradient(135deg, #007aff 0%, #34c759 100%);
+    --gradient-2: linear-gradient(135deg, #f5f5f7 0%, #e8e8ed 100%);
+    --glow-primary: 0 0 20px rgba(0, 122, 255, 0.2);
+    --glow-secondary: 0 0 20px rgba(52, 199, 89, 0.2);
+    --border-color: rgba(0, 122, 255, 0.15);
+    --font-display: 'Inter', sans-serif;
+    --font-body: 'Inter', sans-serif;
 }
 
 * {
@@ -33,8 +33,8 @@ html {
 
 body {
     font-family: var(--font-body);
-    background: var(--dark-bg);
-    color: var(--text-light);
+    background: var(--light-bg);
+    color: var(--text-dark);
     overflow-x: hidden;
     line-height: 1.6;
 }
@@ -50,9 +50,9 @@ body {
     height: 100%;
     z-index: -1;
     background: 
-        radial-gradient(ellipse at 20% 80%, rgba(0, 245, 255, 0.1) 0%, transparent 50%),
-        radial-gradient(ellipse at 80% 20%, rgba(255, 0, 255, 0.1) 0%, transparent 50%),
-        linear-gradient(180deg, #0a0a0f 0%, #0f0f1a 100%);
+        radial-gradient(ellipse at 20% 80%, rgba(0, 122, 255, 0.08) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 20%, rgba(52, 199, 89, 0.08) 0%, transparent 50%),
+        linear-gradient(180deg, #f5f5f7 0%, #ffffff 100%);
 }
 
 .grid-overlay {
@@ -60,8 +60,8 @@ body {
     width: 100%;
     height: 100%;
     background-image: 
-        linear-gradient(rgba(0, 245, 255, 0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(0, 245, 255, 0.03) 1px, transparent 1px);
+        linear-gradient(rgba(0, 122, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 122, 255, 0.02) 1px, transparent 1px);
     background-size: 50px 50px;
     animation: gridMove 20s linear infinite;
 }
@@ -80,10 +80,11 @@ body {
     left: 0;
     width: 100%;
     z-index: 1000;
-    background: rgba(10, 10, 15, 0.9);
+    background: rgba(255, 255, 255, 0.95);
     backdrop-filter: blur(20px);
     border-bottom: 1px solid var(--border-color);
     padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
 }
 
 .nav-container {
@@ -133,7 +134,7 @@ body {
 }
 
 .nav-links a {
-    color: var(--text-light);
+    color: var(--text-dark);
     text-decoration: none;
     font-weight: 500;
     font-size: 1.1rem;
@@ -173,7 +174,7 @@ body {
 .cart-btn {
     background: transparent;
     border: 1px solid var(--border-color);
-    color: var(--text-light);
+    color: var(--text-dark);
     width: 45px;
     height: 45px;
     border-radius: 10px;
@@ -218,7 +219,7 @@ body {
 .hamburger span {
     width: 25px;
     height: 3px;
-    background: var(--text-light);
+    background: var(--text-dark);
     transition: all 0.3s ease;
 }
 
@@ -245,7 +246,7 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    background: rgba(0, 245, 255, 0.1);
+    background: rgba(0, 122, 255, 0.1);
     border: 1px solid var(--border-color);
     padding: 10px 20px;
     border-radius: 30px;
@@ -278,7 +279,7 @@ body {
 
 .glitch {
     position: relative;
-    color: var(--text-light);
+    color: var(--text-dark);
 }
 
 .glitch::before,
@@ -302,19 +303,19 @@ body {
 }
 
 @keyframes glitch-1 {
-    0%, 100% { clip-path: inset(50% 0 30% 0); transform: translate(-2px, 2px); }
-    20% { clip-path: inset(10% 0 60% 0); transform: translate(2px, -2px); }
-    40% { clip-path: inset(80% 0 5% 0); transform: translate(-2px, 2px); }
-    60% { clip-path: inset(30% 0 20% 0); transform: translate(2px, -2px); }
-    80% { clip-path: inset(60% 0 10% 0); transform: translate(-2px, 2px); }
+    0%, 100% { clip-path: inset(50% 0 30% 0); transform: translate(-1px, 1px); }
+    20% { clip-path: inset(10% 0 60% 0); transform: translate(1px, -1px); }
+    40% { clip-path: inset(80% 0 5% 0); transform: translate(-1px, 1px); }
+    60% { clip-path: inset(30% 0 20% 0); transform: translate(1px, -1px); }
+    80% { clip-path: inset(60% 0 10% 0); transform: translate(-1px, 1px); }
 }
 
 @keyframes glitch-2 {
-    0%, 100% { clip-path: inset(30% 0 50% 0); transform: translate(2px, -2px); }
-    20% { clip-path: inset(70% 0 10% 0); transform: translate(-2px, 2px); }
-    40% { clip-path: inset(20% 0 60% 0); transform: translate(2px, -2px); }
-    60% { clip-path: inset(50% 0 30% 0); transform: translate(-2px, 2px); }
-    80% { clip-path: inset(10% 0 70% 0); transform: translate(2px, -2px); }
+    0%, 100% { clip-path: inset(30% 0 50% 0); transform: translate(1px, -1px); }
+    20% { clip-path: inset(70% 0 10% 0); transform: translate(-1px, 1px); }
+    40% { clip-path: inset(20% 0 60% 0); transform: translate(1px, -1px); }
+    60% { clip-path: inset(50% 0 30% 0); transform: translate(-1px, 1px); }
+    80% { clip-path: inset(10% 0 70% 0); transform: translate(1px, -1px); }
 }
 
 .gradient-text {
@@ -357,18 +358,18 @@ body {
 
 .btn-primary {
     background: var(--gradient-1);
-    color: var(--dark-bg);
+    color: #ffffff;
     box-shadow: var(--glow-primary);
 }
 
 .btn-primary:hover {
     transform: translateY(-3px);
-    box-shadow: 0 10px 30px rgba(0, 245, 255, 0.4);
+    box-shadow: 0 10px 30px rgba(0, 122, 255, 0.3);
 }
 
 .btn-secondary {
     background: transparent;
-    color: var(--text-light);
+    color: var(--text-dark);
     border: 1px solid var(--border-color);
 }
 
@@ -421,7 +422,7 @@ body {
     position: absolute;
     font-size: 4rem;
     animation: float 6s ease-in-out infinite;
-    filter: drop-shadow(0 10px 20px rgba(0, 245, 255, 0.3));
+    filter: drop-shadow(0 10px 20px rgba(0, 122, 255, 0.2));
 }
 
 .gadget.phone {
@@ -476,7 +477,7 @@ body {
    Category Navigation
    ========================================== */
 .category-nav {
-    background: var(--dark-card);
+    background: var(--light-card);
     border-top: 1px solid var(--border-color);
     border-bottom: 1px solid var(--border-color);
     padding: 20px 0;
@@ -484,6 +485,7 @@ body {
     top: 80px;
     z-index: 100;
     backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
 }
 
 .category-container {
@@ -609,7 +611,7 @@ body {
 }
 
 .product-card {
-    background: var(--dark-card);
+    background: var(--light-card);
     border: 1px solid var(--border-color);
     border-radius: 16px;
     padding: 25px;
@@ -681,7 +683,7 @@ body {
     background: var(--gradient-1);
     border: none;
     border-radius: 10px;
-    color: var(--dark-bg);
+    color: #ffffff;
     font-weight: 600;
     cursor: pointer;
     transition: all 0.3s ease;
@@ -722,7 +724,7 @@ body {
     max-width: 1400px;
     margin: 0 auto;
     padding: 80px 20px;
-    background: var(--dark-card);
+    background: var(--light-card);
     border-radius: 30px;
     margin: 80px auto;
 }
@@ -735,7 +737,7 @@ body {
 }
 
 .service-card {
-    background: var(--dark-bg);
+    background: var(--light-bg);
     border: 1px solid var(--border-color);
     border-radius: 20px;
     padding: 40px 30px;
@@ -759,7 +761,7 @@ body {
     justify-content: center;
     margin: 0 auto 25px;
     font-size: 2rem;
-    color: var(--dark-bg);
+    color: #ffffff;
 }
 
 .service-card h3 {
@@ -796,8 +798,8 @@ body {
     margin: 0 auto 80px;
     padding: 60px;
     background: 
-        linear-gradient(135deg, rgba(255, 0, 255, 0.2) 0%, rgba(0, 245, 255, 0.2) 100%),
-        var(--dark-card);
+        linear-gradient(135deg, rgba(0, 122, 255, 0.15) 0%, rgba(52, 199, 89, 0.15) 100%),
+        var(--light-card);
     border: 1px solid var(--border-color);
     border-radius: 30px;
     display: flex;
@@ -923,7 +925,7 @@ body {
 }
 
 .showcase-item {
-    background: var(--dark-card);
+    background: var(--light-card);
     border: 1px solid var(--border-color);
     border-radius: 20px;
     padding: 30px;
@@ -973,7 +975,7 @@ body {
     align-items: center;
     gap: 20px;
     padding: 25px;
-    background: var(--dark-card);
+    background: var(--light-card);
     border-radius: 15px;
     border: 1px solid var(--border-color);
     transition: all 0.3s ease;
@@ -992,7 +994,7 @@ body {
     align-items: center;
     justify-content: center;
     font-size: 1.3rem;
-    color: var(--dark-bg);
+    color: #ffffff;
 }
 
 .contact-item h4 {
@@ -1005,7 +1007,7 @@ body {
 }
 
 .contact-form {
-    background: var(--dark-card);
+    background: var(--light-card);
     border: 1px solid var(--border-color);
     border-radius: 20px;
     padding: 40px;
@@ -1020,7 +1022,7 @@ body {
 .form-group textarea {
     width: 100%;
     padding: 15px 20px;
-    background: var(--dark-bg);
+    background: var(--light-bg);
     border: 1px solid var(--border-color);
     border-radius: 10px;
     color: var(--text-light);
@@ -1042,14 +1044,14 @@ body {
 }
 
 .form-group select option {
-    background: var(--dark-bg);
+    background: var(--light-bg);
 }
 
 /* ==========================================
    Footer
    ========================================== */
 .footer {
-    background: var(--dark-card);
+    background: var(--light-card);
     border-top: 1px solid var(--border-color);
     margin-top: 80px;
 }
@@ -1081,7 +1083,7 @@ body {
 .social-links a {
     width: 45px;
     height: 45px;
-    background: var(--dark-bg);
+    background: var(--light-bg);
     border: 1px solid var(--border-color);
     border-radius: 10px;
     display: flex;
@@ -1145,7 +1147,7 @@ body {
     right: -400px;
     width: 400px;
     height: 100vh;
-    background: var(--dark-card);
+    background: var(--light-card);
     border-left: 1px solid var(--border-color);
     z-index: 2000;
     transition: right 0.3s ease;
