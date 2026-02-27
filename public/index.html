@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ericky Digital World | Level Up Your Tech</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="cyber-bg">
+        <div class="grid-overlay"></div>
+        <div class="floating-particles"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">Ericky <span class="highlight">Digital World</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+                <button class="cart-btn"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="pulse"></span>
+                🔥 Cutting Edge Tech Available Now
+            </div>
+            <h1 class="hero-title">
+                <span class="glitch" data-text="LEVEL UP">LEVEL UP</span><br>
+                <span class="gradient-text">YOUR TECH</span>
+            </h1>
+            <p class="hero-subtitle">Discover the latest in electronics, mobile phones, laptops, gaming consoles, and premium accessories. Upgrade your digital life today!</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">
+                    <span>Explore Products</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#services" class="btn btn-secondary">
+                    <i class="fas fa-wrench"></i>
+                    <span>Repair Services</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">5000+</span>
+                    <span class="stat-label">Products</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">98%</span>
+                    <span class="stat-label">Satisfaction</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Support</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-gadgets">
+                <div class="gadget phone">📱</div>
+                <div class="gadget laptop">💻</div>
+                <div class="gadget console">🎮</div>
+                <div class="gadget headphones">🎧</div>
+                <div class="gadget desktop">🖥️</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Navigation -->
+    <section class="category-nav">
+        <div class="category-container">
+            <a href="#phones" class="category-item">
+                <div class="cat-icon">📱</div>
+                <span>Mobile Phones</span>
+            </a>
+            <a href="#laptops" class="category-item">
+                <div class="cat-icon">💻</div>
+                <span>Laptops</span>
+            </a>
+            <a href="#desktops" class="category-item">
+                <div class="cat-icon">🖥️</div>
+                <span>Desktops</span>
+            </a>
+            <a href="#gaming" class="category-item">
+                <div class="cat-icon">🎮</div>
+                <span>Gaming Consoles</span>
+            </a>
+            <a href="#headphones" class="category-item">
+                <div class="cat-icon">🎧</div>
+                <span>Sonic Bass Headphones</span>
+            </a>
+            <a href="#accessories" class="category-item">
+                <div class="cat-icon">🖱️</div>
+                <span>Accessories</span>
+            </a>
+            <a href="#collectibles" class="category-item">
+                <div class="cat-icon">🏆</div>
+                <span>Collectibles</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="section-header">
+            <h2 class="section-title">
+                <span class="title-icon">⚡</span>
+                Premium Products
+            </h2>
+            <p class="section-subtitle">Quality electronics for every need</p>
+        </div>
+
+        <!-- Mobile Phones -->
+        <div id="phones" class="product-category">
+            <div class="category-header">
+                <h3><span class="cat-emoji">📱</span> Mobile Phones</h3>
+                <a href="#" class="view-all">View All <i class="fas fa-chevron-right"></i></a>
+            </div>
+            <div class="products-grid" id="phones-grid">
+                <!-- Products loaded dynamically -->
+            </div>
+        </div>
+
+        <!-- Laptops -->
+        <div id="laptops" class="product-category">
+            <div class="category-header">
+                <h3><span class="cat-emoji">💻</span> Laptops</h3>
+                <a href="#" class="view-all">View All <i class="fas fa-chevron-right"></i></a>
+            </div>
+            <div class="products-grid" id="laptops-grid"></div>
+        </div>
+
+        <!-- Desktops -->
+        <div id="desktops" class="product-category">
+            <div class="category-header">
+                <h3><span class="cat-emoji">🖥️</span> Desktops</h3>
+                <a href="#" class="view-all">View All <i class="fas fa-chevron-right"></i></a>
+            </div>
+            <div class="products-grid" id="desktops-grid"></div>
+        </div>
+
+        <!-- Gaming Consoles -->
+        <div id="gaming" class="product-category">
+            <div class="category-header">
+                <h3><span class="cat-emoji">🎮</span> Gaming Consoles</h3>
+                <a href="#" class="view-all">View All <i class="fas fa-chevron-right"></i></a>
+            </div>
+            <div class="products-grid" id="gaming-grid"></div>
+        </div>
+
+        <!-- Sonic Bass Headphones -->
+        <div id="headphones" class="product-category">
+            <div class="category-header">
+                <h3><span class="cat-emoji">🎧</span> Sonic Bass Headphones</h3>
+                <a href="#" class="view-all">View All <i class="fas fa-chevron-right"></i></a>
+            </div>
+            <div class="products-grid" id="headphones-grid"></div>
+        </div>
+
+        <!-- Accessories -->
+        <div id="accessories" class="product-category">
+            <div class="category-header">
+                <h3><span class="cat-emoji">🖱️</span> Accessories</h3>
+                <a href="#" class="view-all">View All <i class="fas fa-chevron-right"></i></a>
+            </div>
+            <div class="products-grid" id="accessories-grid"></div>
+        </div>
+
+        <!-- Collectibles -->
+        <div id="collectibles" class="product-category">
+            <div class="category-header">
+                <h3><span class="cat-emoji">🏆</span> Collectibles</h3>
+                <a href="#" class="view-all">View All <i class="fas fa-chevron-right"></i></a>
+            </div>
+            <div class="products-grid" id="collectibles-grid"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="section-header">
+            <h2 class="section-title">
+                <span class="title-icon">🔧</span>
+                Store & Repair Services
+            </h2>
+            <p class="section-subtitle">Professional tech solutions</p>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-microchip"></i>
+                </div>
+                <h3>PC & Laptop Upgrades</h3>
+                <p>Boost performance with RAM, SSD, and GPU upgrades. Level up your machine!</p>
+                <a href="#" class="service-link">Book Upgrade <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <h3>Device Repair</h3>
+                <p>Screen replacement, battery issues, water damage - we fix it all!</p>
+                <a href="#" class="service-link">Get Quote <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-store"></i>
+                </div>
+                <h3>Trade-In Program</h3>
+                <p>Upgrade to the latest tech. Trade your old devices for credit!</p>
+                <a href="#" class="service-link">Trade Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-shipping-fast"></i>
+                </div>
+                <h3>Fast Delivery</h3>
+                <p>Free shipping on orders over $100. Same-day delivery available!</p>
+                <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Warranty Support</h3>
+                <p>Extended warranties available. Your tech, protected!</p>
+                <a href="#" class="service-link">View Plans <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <h3>Tech Support</h3>
+                <p>24/7 technical support. We're here to help!</p>
+                <a href="#" class="service-link">Contact Us <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upgrade Banner -->
+    <section class="upgrade-banner">
+        <div class="upgrade-content">
+            <div class="upgrade-text">
+                <h2>🔥 READY TO UPGRADE?</h2>
+                <p>Get up to $300 trade-in credit on select devices</p>
+            </div>
+            <a href="#" class="btn btn-upgrade">Start Trade-In <i class="fas fa-exchange-alt"></i></a>
+        </div>
+        <div class="upgrade-visual">
+            <div class="floating-elements">
+                <span class="float-item">💻</span>
+                <span class="float-item">📱</span>
+                <span class="float-item">🎮</span>
+                <span class="float-item">🎧</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-content">
+                <h2>Welcome to <span class="brand">Ericky Digital World</span></h2>
+                <p>Your premier destination for cutting-edge electronics, premium gadgets, and expert tech services. Since day one, we've been committed to bringing you the latest technology at unbeatable prices.</p>
+                
+                <div class="about-features">
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>100% Authentic Products</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Expert Repair Technicians</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Competitive Prices</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Fast & Reliable Service</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-visual">
+                <div class="tech-showcase">
+                    <div class="showcase-item">
+                        <span class="showcase-icon">📦</span>
+                        <span>Free Shipping</span>
+                    </div>
+                    <div class="showcase-item">
+                        <span class="showcase-icon">🛡️</span>
+                        <span>Secure Payment</span>
+                    </div>
+                    <div class="showcase-item">
+                        <span class="showcase-icon">⚡</span>
+                        <span>Fast Delivery</span>
+                    </div>
+                    <div class="showcase-item">
+                        <span class="showcase-icon">💯</span>
+                        <span>Quality Guaranteed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-header">
+            <h2 class="section-title">
+                <span class="title-icon">📞</span>
+                Get In Touch
+            </h2>
+            <p class="section-subtitle">We'd love to hear from you</p>
+        </div>
+        
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>123 Tech Street, Digital City</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>info@erikydigitalworld.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Hours</h4>
+                        <p>Mon-Sat: 9AM - 8PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <select>
+                        <option>Product Inquiry</option>
+                        <option>Repair Service</option>
+                        <option>Support</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">
+                    <span>Send Message</span>
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">Ericky <span class="highlight">Digital World</span></span>
+                </div>
+                <p>Your trusted source for quality electronics, cutting-edge tech, and expert repair services.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#phones">Mobile Phones</a></li>
+                        <li><a href="#laptops">Laptops</a></li>
+                        <li><a href="#desktops">Desktops</a></li>
+                        <li><a href="#gaming">Gaming</a></li>
+                        <li><a href="#headphones">Headphones</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Repairs</a></li>
+                        <li><a href="#services">Upgrades</a></li>
+                        <li><a href="#services">Trade-In</a></li>
+                        <li><a href="#services">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2026 Ericky Digital World. All rights reserved. | Level Up Your Tech! ⚡</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-price">$0.00</span>
+            </div>
+            <button class="btn btn-primary checkout-btn">
+                <span>Checkout</span>
+                <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+    </div>
+    
+    <div class="cart-overlay"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
